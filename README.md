@@ -26,4 +26,4 @@ northriver-pasteurization-monitor/
 │   ├── test_sse_parser.py      # Test payload malformati, campi nulli, gap event_id e Tstale
 │   ├── test_rule_engine.py     # Test singole spike vs N campioni, Hold priority, deduplicazione/recovery
 │   └── test_integration.py     # Test end-to-end su batch simulati (es. endpoint /replay)
-└── app.py                      # Entry point Streamlit: assembla layout, loop di refresh e moduli ui/[cite: 16, 17, 19, 20, 21, 22, 23]
+└── app.py                      # Entry point Streamlit: assembla layout, loop di refresh e moduli ui/
