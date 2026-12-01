@@ -1,4 +1,5 @@
 ### Repository structure:
+```
 northriver-pasteurization-monitor/
 ├── .gitignore                  # Esclude __pycache__, .pytest_cache, .venv, .env
 ├── README.md                   # Panoramica progetto e comando unico di avvio (OR-01)
@@ -27,3 +28,4 @@ northriver-pasteurization-monitor/
 │   ├── test_rule_engine.py     # Test singole spike vs N campioni, Hold priority, deduplicazione/recovery
 │   └── test_integration.py     # Test end-to-end su batch simulati (es. endpoint /replay)
 └── app.py                      # Entry point Streamlit: assembla layout, loop di refresh e moduli ui/
+```
